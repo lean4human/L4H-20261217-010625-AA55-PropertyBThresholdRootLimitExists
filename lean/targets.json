@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010625-AA55-PropertyBThresholdRootLimitExists",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c16c673861cbca4aedf3a69940e96d74ac675f93ee84c7988dd751133b04d821",
+      "source": {
+        "revision": "0e4187a431027d0b8c1cfcefafb08ba272e0e111",
+        "path": "README.md",
+        "sha256": "50b7718fa51df1f925f29e51b0ddcc043fb3cb8cee5fb087e463695b367c3dd3",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 6, equation (5) and the question whether the limit exists.",
+        "prior_credit": "Abbott and Moser proved existence by comparing the lower and upper root limits. Erdős then identified the limit as two."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each integer $n\\ge 2$, let $m(n)$ be the least number of edges of a finite $n$-uniform hypergraph without Property B. Does $\\lim_{n\\to\\infty}m(n)^{1/n}$ exist as a real number?",
+          "title": "Existence of the root limit for the Property B threshold",
+          "value": "The existence question isolates whether the exponential rate has a limit before specifying its value."
+        },
+        "zh": {
+          "statement": "对每个整数 $n\\ge 2$，令 $m(n)$ 为不具备性质 B 的有限 $n$ 均匀超图的最少边数。 问实数极限 $\\lim_{n\\to\\infty}m(n)^{1/n}$ 是否存在。",
+          "title": "性质 B 阈值的根极限是否存在",
+          "value": "这一问单独检验最少边数的指数增长率是否具有实数极限。"
+        }
+      }
+    }
+  }
 }
